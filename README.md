@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/xyy-huu/makefun-restart-required/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/xyy-huu/makefun-restart-required/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-Restart Required to Update: The Honest One-Line Popup. Prints one brutally honest restart-required popup line.
+An entry for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty. Every restart popup knows exactly when it is interrupting you; this one finally admits it, out loud, in a single line.
 
 ## Run it
 
@@ -12,9 +12,7 @@ Restart Required to Update: The Honest One-Line Popup. Prints one brutally hones
 node main.ts
 ```
 
-Prints one line (132 characters):
-
-> Restart required: I waited until you finally found your flow, and 'Remind me later' just means I'll ask again in 15 minutes, louder.
+The program prints one line: the popup's confession, timed to land exactly when it hurts most.
 
 ---
 
